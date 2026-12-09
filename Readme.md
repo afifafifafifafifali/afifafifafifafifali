@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=FIRA+CODE&pause=1000&background=01322000&width=435&lines=Hey+there%2C%F0%9F%91%8B;I'm+Afif)](https://git.io/typing-svg)
 
-Ceck out my certs: https://www.credly.com/users/afif-ali-saadman
+Check out my certs: https://www.credly.com/users/afif-ali-saadman
 
 # About Me
 I'm a random guy in the backrooms. Known to everyone by my both physical and virtual presence. Call me by my pseudonym "Afif". I focus on low-level programming, OS development, and hardware-level projects. Me is interested in AI/ML. I also work in cybersec(pen testing)
